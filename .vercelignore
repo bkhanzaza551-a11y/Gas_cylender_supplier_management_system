@@ -1,0 +1,13 @@
+/node_modules
+/tests
+/.git
+.env
+.env.*
+!.env.example
+/public/public.zip
+/public/uploads
+/storage/logs/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/cache/*
+.phpunit.result.cache
