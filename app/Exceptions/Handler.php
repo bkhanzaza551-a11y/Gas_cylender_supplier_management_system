@@ -43,6 +43,6 @@ class Handler extends ExceptionHandler
     {
         $this->reportable(function (Throwable $e) {
             error_log('[LARAVEL_ERR] ' . get_class($e) . ': ' . $e->getMessage() . ' @ ' . $e->getFile() . ':' . $e->getLine());
-        });
+        })->stop();
     }
 }
